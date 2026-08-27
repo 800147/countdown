@@ -36,6 +36,10 @@ const onInterval = () => {
 
   minutesField.innerText = `${String(h).padStart(1, '0')}:${String(m).padStart(2, '0')}`;
   secondsField.innerText = `:${String(s).padStart(2, 0)}`;
+
+  if (currSeconds === 0) {
+    clearInterval(runInterval);
+  }
 }
 
 const start = () => {
@@ -45,6 +49,7 @@ const start = () => {
   startSeconds = Number(hVal) * 3600 + Number(mVal) * 60;
   startTime = performance.now();
   runInterval = setInterval(onInterval, 1000);
+  onInterval();
 }
 
 const erase = () => {
