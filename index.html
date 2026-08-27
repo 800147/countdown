@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="color-scheme" content="dark">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Countdown</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,&lt;svg viewBox='-9 -14.5 18 18' xmlns='http://www.w3.org/2000/svg'>&lt;text text-anchor='middle'>⏲️&lt;/text>&lt;/svg>"
+    >
+    <link
+      rel="stylesheet"
+      href="./style.css"
+    >
+    <script src="./script.js" type="module"></script>
+  </head>
+  <body>
+    <div class="FullscreenOnly ButtonsGrid">
+      <button type="button" class="Button Button_unfullscreen" id="unfullscreenButton">unfullscreen</button>
+    </div>
+    <div class="Time" id="timeField">
+      <span class="Time-Minutes" id="minutesField">0:00</span><span class="Time-Seconds" id="secondsField">:00</span>
+    </div>
+    <div class="UnfullscreenOnly ButtonsGrid">
+      <button type="button" class="Button" data-number="1">1</button>
+      <button type="button" class="Button" data-number="2">2</button>
+      <button type="button" class="Button" data-number="3">3</button>
+      <button type="button" class="Button" data-number="4">4</button>
+      <button type="button" class="Button" data-number="5">5</button>
+      <button type="button" class="Button" data-number="6">6</button>
+      <button type="button" class="Button" data-number="7">7</button>
+      <button type="button" class="Button" data-number="8">8</button>
+      <button type="button" class="Button" data-number="9">9</button>
+      <button type="button" class="Button" id="clearButton">✗</button>
+      <button type="button" class="Button" data-number="0">0</button>
+      <button type="button" class="Button" id="eraseButton">←</button>
+      <button type="button" class="Button Button_start" id="startButton">start</button>
+      <button type="button" id="fullscreenButton">⛶</button>
+    </div>
+  </body>
+</html>
