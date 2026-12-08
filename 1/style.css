@@ -1,0 +1,108 @@
+:root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 8px;
+  height: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+  display: grid;
+  align-content: end;
+  grid-auto-rows: max-content;
+  gap: 8px;
+  color: white;
+  background-color: black;
+}
+
+:root:fullscreen body {
+  padding-top: 40px;
+  grid-template-rows: 1fr max-content;
+  align-items: center;
+}
+
+.ButtonsGrid {
+  display: grid;
+  width: 100%;
+  margin: 0 auto;
+  max-width: 400px;
+  gap: 8px;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-auto-rows: 40px;
+}
+
+.Button {
+  appearance: none;
+  border: none;
+  border-radius: 10px;
+  padding: 0;
+  font-size: 20px;
+  line-height: 1;
+  color: #ddd;
+  background-color: #333;
+}
+
+.Button_start {
+  grid-column: 1/3;
+}
+
+.Button_unfullscreen {
+  grid-column: 1/4;
+}
+
+audio:playing ~ .ButtonsGrid .Button_unfullscreen {
+  grid-column: 2/4;
+}
+
+
+.Button_mute:not(audio:playing ~ .ButtonsGrid *) {
+  display: none;
+}
+
+.Time {
+  font-family: "Chivo Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1;
+  font-size: 96px;
+  text-align: center;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  text-wrap: nowrap;
+  /*font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;*/
+}
+
+.Time-Colon {
+  margin: 0 -0.35ex;
+}
+
+:root:fullscreen .Time {
+  font-size: 36svw;
+}
+
+/*.Time-Seconds {
+  opacity: 0.66;
+  font-size: 0.66em;
+}*/
+
+:root:fullscreen .UnfullscreenOnly,
+:root:not(:fullscreen) .FullscreenOnly {
+  display: none;
+}
+
+/*@media (prefers-color-scheme: light) {
+}*/
+
+body {
+  color: #222;
+  background-color: white;
+}
+
+.Button {
+  color: #333;
+  background-color: #ddd;
+}
